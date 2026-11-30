@@ -385,6 +385,23 @@ window.POCOCO_CASES = [
     ]
   },
   {
+    "id": "7665373482074524950",
+    "title": "A Storybook Escape Under the Stars",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@maciastracy/video/7665373482074524950",
+    "direction": "Cozy night • Storybook escapism",
+    "overview": "Builds around one emotional promise—a little escape from reality—and pairs a Peter Pan–inspired projection with an intimate night-in atmosphere.",
+    "watch": "Full video",
+    "visual": "Projection-led color and a dark, softly styled room turn an everyday space into a cinematic storybook scene without overcrowding the frame.",
+    "learn": "Choose one projection theme that matches the caption and audio, then use restrained styling and slow pacing so the atmosphere carries the story.",
+    "category": "spaces",
+    "priority": 0,
+    "types": [
+      "lifestyle-home-design",
+      "sleep-recovery"
+    ]
+  },
+  {
     "id": "DLSTk-nxkTD",
     "title": "The Classic Cozy Desk Setup",
     "platform": "instagram",
@@ -513,6 +530,22 @@ window.POCOCO_CASES = [
     "watch": "00:01–00:10",
     "visual": "The whole reel is worth watching: the fixed environment makes each change easy to compare.",
     "learn": "Keep one angle or one room and change discs on the music beat for a clear, satisfying comparison.",
+    "category": "product",
+    "priority": 0,
+    "types": [
+      "lifestyle-home-design"
+    ]
+  },
+  {
+    "id": "QaNa3w96IfY",
+    "title": "Full Projector Review and Visual Test",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=QaNa3w96IfY",
+    "direction": "Long-form review • Projection testing",
+    "overview": "A detailed review covering setup, discs, operation, comparison, and real projection results in a dark environment.",
+    "watch": "00:53–01:57 and 04:12–05:54",
+    "visual": "The montage is useful for atmosphere; the later test section clearly demonstrates discs, focus, and real-world projection quality.",
+    "learn": "Use wide shots to show projection coverage, then add close-ups of the discs, controls, and focusing process.",
     "category": "product",
     "priority": 0,
     "types": [
@@ -756,6 +789,23 @@ window.POCOCO_CASES = [
     "priority": 2,
     "types": [
       "lifestyle-home-design"
+    ]
+  },
+  {
+    "id": "7678496606668213517",
+    "title": "A Sensory Calm-Down Corner for School Speech Therapy",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@sarah_slp/video/7678496606668213517",
+    "direction": "School SLP • Sensory support • Communication",
+    "overview": "A school SLP creates a cozy sensory space where students can regulate, connect, and communicate without immediate pressure to talk.",
+    "watch": "00:36",
+    "visual": "The projector becomes a shared point of attention, with space scenes now and ocean-animal scenes planned for a therapy unit.",
+    "learn": "Show the environment as a support tool first, then connect it to one concrete learning or communication goal.",
+    "category": "education",
+    "priority": 5,
+    "types": [
+      "neurodivergent-support",
+      "parenting-family"
     ]
   },
   {
