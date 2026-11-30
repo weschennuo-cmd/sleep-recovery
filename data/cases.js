@@ -827,6 +827,24 @@ window.POCOCO_CASES = [
     ]
   },
   {
+    "id": "Deg8ZX0TsMr",
+    "title": "A Moon-Phase Yoga Practice",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/Deg8ZX0TsMr/",
+    "direction": "Evening wellness • Yoga • Moon-phase reflection",
+    "overview": "A yoga creator pairs a galaxy projection with a moon-phase reflection, framing movement and rest as a practice that can meet changing energy.",
+    "watch": "Full reel",
+    "visual": "The creator’s yoga practice sits inside a quiet projected universe, so the atmosphere supports the message without overpowering the body-led movement.",
+    "learn": "Let the visual environment reinforce the emotional idea of the routine, then show both movement and rest so the wellness story feels human rather than over-promised.",
+    "category": "wellness",
+    "priority": 4,
+    "types": [
+      "wellness-healthy-living",
+      "mental-wellness",
+      "personal-growth-womens-lifestyle"
+    ]
+  },
+  {
     "id": "Ddn-otVM6VG",
     "title": "A Dreamy Nighttime Sanctuary",
     "platform": "instagram",

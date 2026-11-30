@@ -4,15 +4,15 @@ window.POCOCO_GUIDES = {
   "guides": [
     {
       "slug": "parenting-family",
-      "short": "Parenting",
-      "title": "Parenting & Family",
+      "short": "Family",
+      "title": "Family & Parenting",
       "icon": "PA",
-      "tagline": "Practical transitions. Shared attention. Calmer family nights.",
+      "tagline": "Bedtime transitions, shared attention, and screen-free family rituals.",
       "footer": "Lead with the family moment. Let POCOCO support the routine.",
       "angles": [
         {
           "lens": "Predictability",
-          "title": "The room is part of the bedtime transition",
+          "title": "Family & Parenting",
           "copy": "Show how light, pace, screens, and familiar cues can make the move from daytime energy into evening feel easier to understand."
         },
         {
@@ -102,14 +102,14 @@ window.POCOCO_GUIDES = {
     {
       "slug": "sleep-recovery",
       "short": "Sleep",
-      "title": "Sleep & Recovery",
+      "title": "Sleep & Evening Routines",
       "icon": "SL",
-      "tagline": "Lower-interaction evenings. Clearer wind-down cues. More intentional rest.",
+      "tagline": "Wind-down cues, lower-interaction evenings, and restorative rituals.",
       "footer": "Build the ritual first. Let the product become the cue.",
       "angles": [
         {
           "lens": "Environmental cue",
-          "title": "The day may be over while the room still feels active",
+          "title": "Sleep & Evening Routines",
           "copy": "Start from bright light, phone use, work residue, or post-training stimulation rather than making a medical sleep claim."
         },
         {
@@ -198,15 +198,15 @@ window.POCOCO_GUIDES = {
     },
     {
       "slug": "neurodivergent-support",
-      "short": "Neuro",
-      "title": "Neurodivergent Support",
+      "short": "Education",
+      "title": "Education & Sensory Support",
       "icon": "NE",
-      "tagline": "Personal sensory preferences. Gentler transitions. Supportive spaces.",
+      "tagline": "Sensory-friendly learning spaces, speech support, and individual regulation cues.",
       "footer": "Lead with lived experience, choice, and individual difference.",
       "angles": [
         {
           "lens": "Sensory preference",
-          "title": "Show what works for this person, not everyone",
+          "title": "Education & Sensory Support",
           "copy": "Use first-person experience and acknowledge that visual, auditory, and tactile preferences can differ widely."
         },
         {
@@ -295,15 +295,15 @@ window.POCOCO_GUIDES = {
     },
     {
       "slug": "mental-wellness",
-      "short": "Mental",
-      "title": "Mental Wellness & Emotional Health",
+      "short": "Reset",
+      "title": "Mental Wellness & Personal Reset",
       "icon": "ME",
-      "tagline": "Emotional permission. Softer attention. A room that asks for less.",
+      "tagline": "Gentle decompression, emotional space, and low-pressure self-care.",
       "footer": "Support a moment of calm without turning the product into treatment.",
       "angles": [
         {
           "lens": "Soft fascination",
-          "title": "Replace fast input with a gentler visual focus",
+          "title": "Mental Wellness & Personal Reset",
           "copy": "Show something beautiful enough to hold attention without asking the viewer to scroll, reply, or keep processing."
         },
         {
@@ -393,14 +393,14 @@ window.POCOCO_GUIDES = {
     {
       "slug": "wellness-healthy-living",
       "short": "Wellness",
-      "title": "Wellness & Healthy Living",
+      "title": "Evening Routines & Wellness",
       "icon": "WE",
-      "tagline": "Habit stacking. Recovery atmosphere. Everyday wellbeing.",
+      "tagline": "Yoga, meditation, reading, and repeatable evening rituals.",
       "footer": "Show wellness as small habits and environments working together.",
       "angles": [
         {
           "lens": "Habit stacking",
-          "title": "Add atmosphere to a habit the audience already trusts",
+          "title": "Evening Routines & Wellness",
           "copy": "Place POCOCO beside stretching, hydration, skincare, reading, tea, or another routine that already belongs to the creator."
         },
         {
@@ -489,15 +489,15 @@ window.POCOCO_GUIDES = {
     },
     {
       "slug": "personal-growth-womens-lifestyle",
-      "short": "Personal",
-      "title": "Personal Growth & Women’s Lifestyle",
+      "short": "Lifestyle",
+      "title": "Personal Growth & Lifestyle",
       "icon": "PG",
-      "tagline": "Mental-load relief. Personal boundaries. Self-care that feels like yours.",
+      "tagline": "Boundaries, self-directed time, and realistic lifestyle storytelling.",
       "footer": "Make the story intimate, honest, and grounded in real personal time.",
       "angles": [
         {
           "lens": "Mental load",
-          "title": "The body can stop while the mind keeps carrying everything",
+          "title": "Personal Growth & Lifestyle",
           "copy": "Start from the invisible processing of work, care, planning, and self-improvement rather than a generic busy-day montage."
         },
         {
@@ -586,15 +586,15 @@ window.POCOCO_GUIDES = {
     },
     {
       "slug": "lifestyle-home-design",
-      "short": "Home",
-      "title": "Lifestyle, Home & Design",
+      "short": "Spaces",
+      "title": "Room, Desk & Seasonal Design",
       "icon": "HO",
-      "tagline": "Visual identity. Layered lighting. Rooms people want to stay in.",
+      "tagline": "Room transformations, desk setups, visual styling, and seasonal scenes.",
       "footer": "Let the room transformation lead, then prove that the space is lived in.",
       "angles": [
         {
           "lens": "Visual identity",
-          "title": "Treat projection as a design layer, not a small light",
+          "title": "Room, Desk & Seasonal Design",
           "copy": "Show how the whole room changes through imagery, scale, color, and the way projection falls across furniture and people."
         },
         {
