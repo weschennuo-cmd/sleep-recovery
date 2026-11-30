@@ -1,5 +1,5 @@
 window.POCOCO_GUIDES = {
-  "libraryUpdated": "2026-07-26",
+  "libraryUpdated": "2026-11-30",
   "initialVisible": 6,
   "guides": [
     {
@@ -86,12 +86,12 @@ window.POCOCO_GUIDES = {
         "avoid": "“POCOCO makes children fall asleep faster or regulates every child’s nervous system.”"
       },
       "featuredIds": [
-        "DXxsMZdOuf1",
-        "DN6H6SVjqU2",
-        "DQUoElKEjzz",
-        "DQmOUdjCHwd",
-        "DSK_cb-DyaU",
-        "DMxIJEwMpY8"
+        "DgKu0KCBtKs",
+        "DgLEWPjpRhY",
+        "DgICFRzuVfD",
+        "DfBKRbDgucJ",
+        "DgOUPWgBnuT",
+        "Dd71P62OMJD"
       ],
       "visualIds": [
         "DSK_cb-DyaU",
@@ -183,17 +183,17 @@ window.POCOCO_GUIDES = {
         "avoid": "“It treats insomnia, increases deep sleep, or accelerates physical recovery.”"
       },
       "featuredIds": [
-        "DWjqsolDCSt",
-        "DW1ofFNCD5n",
-        "DXb4jF9zUPt",
-        "Da09N25z_gm",
-        "DZ-4NZhxlV1",
-        "DPQFB_QDJu9"
+        "DdrHJr4u0iG",
+        "Dd71P62OMJD",
+        "DfkIKJbOoLJ",
+        "DcMQtLKpw7T",
+        "DgD6EhiRe_7",
+        "DfBKRbDgucJ"
       ],
       "visualIds": [
         "DW1ofFNCD5n",
         "DZ-4NZhxlV1",
-        "DOyl4ywEVga"
+        "DSYFLJZEQNa"
       ]
     },
     {
@@ -280,17 +280,17 @@ window.POCOCO_GUIDES = {
         "avoid": "“This regulates neurodivergent nervous systems or works for sensory children.”"
       },
       "featuredIds": [
-        "DOvtftejmco",
-        "DOgoxg8CdbG",
-        "DNGFrBSNj_o",
-        "DWjqsolDCSt",
-        "DN6H6SVjqU2",
-        "DXb4jF9zUPt"
+        "DeUu5Hckhuc",
+        "DgJMZVpRpfH",
+        "DgLEWPjpRhY",
+        "DgICFRzuVfD",
+        "DewxsJZBipS",
+        "Dfk-JTZzXSH"
       ],
       "visualIds": [
         "DN6H6SVjqU2",
-        "DOvtftejmco",
-        "DOgoxg8CdbG"
+        "DOgoxg8CdbG",
+        "DOvtftejmco"
       ]
     },
     {
@@ -377,17 +377,17 @@ window.POCOCO_GUIDES = {
         "avoid": "“It treats anxiety, trauma, depression, or regulates the nervous system.”"
       },
       "featuredIds": [
-        "Da09N25z_gm",
-        "DNGFrBSNj_o",
-        "DYSE8hvSXEc",
-        "DOyl4ywEVga",
-        "DXb4jF9zUPt",
-        "DYfDKaWsk6l"
+        "DfoMljZGxTh",
+        "DcT04xNvccJ",
+        "Dcm107YT9TG",
+        "Ddn-otVM6VG",
+        "Dd4RN4AIAxr",
+        "DcQxGaJI5yl"
       ],
       "visualIds": [
         "DOyl4ywEVga",
-        "DYfDKaWsk6l",
-        "DZ-4NZhxlV1"
+        "DYSE8hvSXEc",
+        "DavuYrEoAjJ"
       ]
     },
     {
@@ -474,17 +474,17 @@ window.POCOCO_GUIDES = {
         "avoid": "“It lowers cortisol, improves hormones, or speeds muscle recovery.”"
       },
       "featuredIds": [
-        "DYfDKaWsk6l",
-        "DOyl4ywEVga",
-        "DavuYrEoAjJ",
-        "DW1ofFNCD5n",
-        "DYSE8hvSXEc",
-        "DROc-xCEkW5"
+        "DcT04xNvccJ",
+        "Ddn-otVM6VG",
+        "DdgQQw_s4_A",
+        "Dd4RN4AIAxr",
+        "Dcm107YT9TG",
+        "DfoMljZGxTh"
       ],
       "visualIds": [
         "DYfDKaWsk6l",
-        "DOyl4ywEVga",
-        "DYSE8hvSXEc"
+        "DZ-4NZhxlV1",
+        "DPQFB_QDJu9"
       ]
     },
     {
@@ -571,17 +571,17 @@ window.POCOCO_GUIDES = {
         "avoid": "“It balances hormones, cures burnout, or fixes emotional health.”"
       },
       "featuredIds": [
-        "DYSE8hvSXEc",
-        "DYfDKaWsk6l",
-        "DOyl4ywEVga",
-        "DZ-4NZhxlV1",
-        "DavuYrEoAjJ",
-        "DOgoxg8CdbG"
+        "DfoMljZGxTh",
+        "Dcm107YT9TG",
+        "Dd4RN4AIAxr",
+        "DdgQQw_s4_A",
+        "DcT04xNvccJ",
+        "Ddn-otVM6VG"
       ],
       "visualIds": [
         "DYSE8hvSXEc",
-        "DYfDKaWsk6l",
-        "DPBwFX5Ek1F"
+        "DOyl4ywEVga",
+        "DZ-4NZhxlV1"
       ]
     },
     {
@@ -668,12 +668,12 @@ window.POCOCO_GUIDES = {
         "avoid": "“It is only a cute lamp or a projection effect for an empty wall.”"
       },
       "featuredIds": [
-        "DYAjDCVIcpy",
-        "DYevdfpxBmO",
-        "DR2c3eSjRuz",
-        "DLSTk-nxkTD",
-        "DSTkhKDCX5s",
-        "DROc-xCEkW5"
+        "DdW5EsNtcgm",
+        "DdCHO7xMWKE",
+        "DcEEec5oCDQ",
+        "DgOUPWgBnuT",
+        "DfPyn_4Rl_i",
+        "Dew_xMtI_ny"
       ],
       "visualIds": [
         "DYAjDCVIcpy",
